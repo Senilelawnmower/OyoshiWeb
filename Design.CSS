@@ -36,5 +36,8 @@ body{
 }
 
 #about{
-    font-family: sans-serif;
+    background-color: #F7E9D7;
+    font-weight: bold;
+    font-size: 50px;
+    font-family: open-sans;
 }
