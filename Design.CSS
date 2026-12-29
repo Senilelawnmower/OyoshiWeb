@@ -6,12 +6,17 @@ h1{
 }
 header{
     display: flex;
-    justify-content: space-evenly;
+    justify-content: space-between;
     align-items: center;
 }
 
+nav{
+    display: flex;
+    gap: 60px;
+    font-size: 20px;
+    padding-right: 60px;
+}
 nav a{
     color: black;
-    text-decoration: underline;
-    font-size: 20px;
+    text-decoration: none;
 }
