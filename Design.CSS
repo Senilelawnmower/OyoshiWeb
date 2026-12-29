@@ -1,0 +1,15 @@
+h1{
+    font-family: cursive;
+    text-align: left;
+    font-size: 70px;
+    color: Black;
+}
+nav{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    font-family: oswald;
+    font-weight:bold;   
+    font-size: 26px;
+
+}
