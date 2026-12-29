@@ -2,10 +2,10 @@
     font-family: cursive;
     text-align: left;
     font-size: 70px;
-    color: Black;
+    color: white;
 }
 header{
-    background-color: #FFE3C0;
+    background-color: #4A0F0F;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -20,14 +20,14 @@ nav{
 }
 nav a{
     width: 60px;
-     color: black;
+    color: white;
+    transition: all 0.35s ease;
      text-decoration: none;
+
 }
 nav a:hover{
-    font-weight: bold;
     text-decoration: underline;
     color: #CD4343;
-    transition: all 0.35s ease;
 }
 
 body{
