@@ -5,7 +5,8 @@
     color: white;
 }
 header{
-    background-color: #4A0F0F;
+    padding:20px;
+    background-color: #F7E9D7;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -16,16 +17,17 @@ nav{
     display: flex;
     gap: 60px;
     font-size: 25px;
-    padding-right: 60px;
+    padding-right: 40px;
 }
 nav a{
     width: 60px;
-    color: white;
+    color: black;
     transition: all 0.35s ease;
      text-decoration: none;
 
 }
 nav a:hover{
+    font-weight:bold;
     text-decoration: underline;
     color: #CD4343;
 }
