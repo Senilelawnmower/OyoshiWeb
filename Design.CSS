@@ -42,13 +42,12 @@ body{
 
 #home{
     position: relative;
-    background-image: url(Insidearea.png);
-    background-size: cover;
-    background-position: center;
     height: 900px;
 }
 
 #home h1{
+    position: relative;
+    z-index: 1;
     text-align: center;
     color: rgb(255, 251, 254);
     font-family: 'Times New Roman', Times, serif;
@@ -57,6 +56,8 @@ body{
 }
 
 #home h2{
+    position: relative;
+    z-index: 1;
     text-align: center;
     color: white;
     font-family: 'Times New Roman', Times, serif;
@@ -93,7 +94,7 @@ body{
     font-size: 25px;
     padding-right: 500px;
     padding-left: 200px;
-    padding-top: 100    px;
+    padding-top: 100px;
     text-shadow: 2px 2px 2px rgb(0, 0, 0);
 }
 #about img{
@@ -104,7 +105,20 @@ body{
     padding-left: 1000px;
 }
 
-#imone, #imtwo{
+
+#imone{ 
+    background-image: url(Insidearea.png);
+    position: absolute;
+    width: 100%;
+    top:0;
+    left:0;
+    height: 100%;   
+    background-size: cover;
+    background-position: center;
+    opacity: 1;
+    transition: opacity 0.7s ease;
+}
+#imtwo{
     position: absolute;
     width: 100%;
     top:0;
@@ -114,8 +128,8 @@ body{
     background-position: center;
     opacity: 0;
     transition: opacity 0.7s ease;
-
 }
+
 
 
 

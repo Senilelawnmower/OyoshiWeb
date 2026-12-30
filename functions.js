@@ -1,3 +1,6 @@
+const imone = document.querySelector('#imone');
+const imtwo = document.querySelector('#imtwo');
+
 
 const n = document.querySelector('header');
 window.addEventListener('scroll', () => {
@@ -8,6 +11,7 @@ window.addEventListener('scroll', () => {
     }
 });
 let i = 0;
+let ione = true;
 const images = ['Insidearea.png', 'tableArea.png', 'barthingy.png'];
 const home = document.querySelector('#home');
 setInterval(() => {
@@ -19,5 +23,14 @@ i++;
 if(i >= images.length){
     i=0;
 }
-home.style.backgroundImage = `url(${images[i]})`;
+if(ione==true){
+imtwo.style.backgroundImage = `url(${images[i]})`;
+imtwo.style.opacity = 1;
+ione = false;
+}
+else{
+    imone.style.backgroundImage = `url(${images[i]})`;
+    imtwo.style.opacity = 0;
+    ione = true;
+}
 }
