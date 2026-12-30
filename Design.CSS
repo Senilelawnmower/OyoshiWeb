@@ -71,3 +71,35 @@ body{
     height: 800px;
     margin-top: 0px;
 }
+
+#about h3{
+    margin-top: 0px;
+    text-align: center;
+    color: rgb(233, 233, 156);
+    font-family: Sans-serif;
+    font-weight: bold;
+    font-size: 50px;
+    padding-top: 200px;
+    padding-right: 200px;
+    text-shadow: 2px 2px 2px rgb(0, 0, 0)
+}
+
+#about p{
+    font-weight: bold;
+    text-align: left;
+    color: rgb(233, 233, 156);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 25px;
+    padding-right: 500px;
+    padding-left: 200px;
+    padding-top: 100    px;
+    text-shadow: 2px 2px 2px rgb(0, 0, 0);
+}
+#about img{
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+    height: auto;
+    padding-left: 1000px;
+}
+
