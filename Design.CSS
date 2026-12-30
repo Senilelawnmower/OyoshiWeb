@@ -1,14 +1,18 @@
 
 header{
     padding:20px;
-    background-color: #F7E9D7;
+    background-color: transparent;
     display: flex;
     justify-content: space-between;
     align-items: center;
+
+    position: fixed;
+    top: 0;
+    width: 100%;
 }
 
 nav{
-    font-family: sans-serif;
+    font-family: times;
     display: flex;
     gap: 60px;
     font-size: 25px;
@@ -34,8 +38,15 @@ body{
 }
 
 #about{
-    background-color: #F7E9D7;
+    background-image: url(Interior.png);
+    background-size: cover;
+    background-position: center;
+    height: 600px;
     font-weight: bold;
-    font-size: 50px;
-    font-family: open-sans;
+    font-size: 25px;
+    font-family: sans-serif;
+}
+
+#about h2{
+    margin-top: 0px;
 }
