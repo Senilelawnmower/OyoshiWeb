@@ -9,6 +9,10 @@ const observer = new IntersectionObserver((scroll) => {
         sushiR.style.transform = 'translateX(0)';
         sushiL.style.transform = 'translateX(0)';
     }
+    else if(!scroll[0].isIntersecting){
+        sushiR.style.transform = 'translateX(300px)';
+        sushiL.style.transform = 'translateX(-300px)';
+    }
 });
 observer.observe(about);
 
