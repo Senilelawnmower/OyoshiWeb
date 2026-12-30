@@ -2,6 +2,15 @@
     font-family: kan;
     src: url('Kanit-ExtraBoldItalic.ttf');
 }
+@font-face {
+    font-family: yuji;
+    src: url('YujiSyuku-Regular.ttf');
+}
+@font-face {
+    font-family: cormorant;
+    src: url('Cormorant.ttf');
+
+}
 header{
     padding:20px;
     background-color: transparent;
@@ -53,7 +62,7 @@ body{
     z-index: 1;
     text-align: center;
     color: rgb(255, 251, 254);
-    font-family: kan, Times, serif;
+    font-family: cormorant, Times, serif;
     font-size: 100px;
     text-shadow: 5px 5px 4px rgb(0, 0, 0);
 }
@@ -80,20 +89,28 @@ body{
 #about h3{
     margin-top: 0px;
     text-align: center;
-    color: rgb(233, 233, 156);
-    font-family: Sans-serif;
+    color: #F5E8D4;
+    font-family: cormorant, Times, serif;
     font-weight: bold;
-    font-size: 50px;
-    padding-top: 200px;
-    padding-right: 200px;
+    font-size: 60px;
+    padding-top: 150px;
     text-shadow: 2px 2px 2px rgb(0, 0, 0)
 }
+#about hr{
+    margin-top: -50px;
+    height: 3px;
+     border: none;
+    background-color: #C8AA78;
+    width: 200px;
+
+}
+
 /* Holy crap my organization sucks */
 #about p{
     font-weight: bold;
     text-align: left;
     color: rgb(233, 233, 156);
-    font-family: 'Times New Roman', Times, serif;
+    font-family: yuji, Times, serif;
     font-size: 25px;
     padding-right: 500px;
     padding-left: 200px;
