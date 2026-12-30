@@ -1,5 +1,14 @@
 const imone = document.querySelector('#imone');
 const imtwo = document.querySelector('#imtwo');
+const about = document.querySelector('#about');
+
+const observer = new IntersectionObserver((scroll) => {
+    if(scroll[0].isIntersecting){
+        sushiR.style.transform = 'translateX(0)';
+        sushiL.style.transform = 'translateX(300)';
+    }
+});
+observer.observe(about);
 
 
 const n = document.querySelector('header');
@@ -17,6 +26,7 @@ const home = document.querySelector('#home');
 setInterval(() => {
     cycleImages();
 }, 5000);
+
 
 function cycleImages(){
 i++;
