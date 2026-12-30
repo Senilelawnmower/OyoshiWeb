@@ -41,7 +41,8 @@ body{
 }
 
 #home{
-    background-image: url(Interior.png);
+    position: relative;
+    background-image: url(Insidearea.png);
     background-size: cover;
     background-position: center;
     height: 900px;
@@ -65,7 +66,7 @@ body{
 
 
 #about{
-    background-image: url(Bar.png);
+    background-image: url(barthingy.png);
     background-size: cover;
     background-position: center;
     height: 800px;
@@ -83,7 +84,7 @@ body{
     padding-right: 200px;
     text-shadow: 2px 2px 2px rgb(0, 0, 0)
 }
-
+/* Holy crap my organization sucks */
 #about p{
     font-weight: bold;
     text-align: left;
@@ -102,4 +103,19 @@ body{
     height: auto;
     padding-left: 1000px;
 }
+
+#imone, #imtwo{
+    position: absolute;
+    width: 100%;
+    top:0;
+    left:0;
+    height: 100%;   
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transition: opacity 0.7s ease;
+
+}
+
+
 
