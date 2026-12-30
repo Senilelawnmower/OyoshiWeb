@@ -1,11 +1,13 @@
 const imone = document.querySelector('#imone');
 const imtwo = document.querySelector('#imtwo');
 const about = document.querySelector('#about');
+const sushiR = document.querySelector('#sushiR');
+const sushiL = document.querySelector('#sushiL');
 
 const observer = new IntersectionObserver((scroll) => {
     if(scroll[0].isIntersecting){
         sushiR.style.transform = 'translateX(0)';
-        sushiL.style.transform = 'translateX(300)';
+        sushiL.style.transform = 'translateX(0)';
     }
 });
 observer.observe(about);

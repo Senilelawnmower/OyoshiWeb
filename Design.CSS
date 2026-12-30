@@ -183,13 +183,15 @@ body{
     transition: transform 2s ease;
 }
 #about #sushiL{
+    transform: translateX(-300px);
     position: absolute;
     display: block;
     margin: 0px;
     height: 200px;
     width: 200px;
-    left: -1200px;
+    left: -950px;
     top: 400px;
+    transition: transform 2s ease;
 }
 
 
