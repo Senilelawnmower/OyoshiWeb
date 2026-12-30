@@ -87,7 +87,7 @@ body{
     background-image: url(barthingy.png);
     background-size: cover;
     background-position: center;
-    height: 800px;
+    height: 750px;
     margin-top: 0px;
 }
 
@@ -176,10 +176,10 @@ body{
     position: absolute;
     display: block;
     margin: 0px;
-    height: 200px;
-    width: 200px;
+    height: 250px;
+    width: 250px;
     right: 50px;
-    top: 400px;
+    top: 250px;
     transition: transform 2s ease;
 }
 #about #sushiL{
@@ -187,10 +187,10 @@ body{
     position: absolute;
     display: block;
     margin: 0px;
-    height: 200px;
-    width: 200px;
+    height: 250px;
+    width: 250px;
     left: -950px;
-    top: 400px;
+    top: 250px;
     transition: transform 2s ease;
 }
 

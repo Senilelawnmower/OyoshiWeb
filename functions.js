@@ -4,17 +4,7 @@ const about = document.querySelector('#about');
 const sushiR = document.querySelector('#sushiR');
 const sushiL = document.querySelector('#sushiL');
 
-const observer = new IntersectionObserver((scroll) => {
-    if(scroll[0].isIntersecting){
-        sushiR.style.transform = 'translateX(0)';
-        sushiL.style.transform = 'translateX(0)';
-    }
-    else if(!scroll[0].isIntersecting){
-        sushiR.style.transform = 'translateX(300px)';
-        sushiL.style.transform = 'translateX(-300px)';
-    }
-});
-observer.observe(about);
+
 
 
 const n = document.querySelector('header');
@@ -50,3 +40,15 @@ else{
     ione = true;
 }
 }
+
+const observer = new IntersectionObserver((scroll) => {
+    if(scroll[0].isIntersecting){
+        sushiR.style.transform = 'translateX(0)';
+        sushiL.style.transform = 'translateX(0)';
+    }
+    else if(!scroll[0].isIntersecting){
+        sushiR.style.transform = 'translateX(300px)';
+        sushiL.style.transform = 'translateX(-300px)';
+    }
+});
+observer.observe(about);
