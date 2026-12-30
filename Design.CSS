@@ -18,7 +18,7 @@ nav{
     font-family: times;
     display: flex;
     gap: 60px;
-    font-size: 25px;
+    font-size: 20px;
     padding-right: 40px;
 }
 nav a{
@@ -30,7 +30,7 @@ nav a{
 
 }
 nav a:hover{
-    font-size: 27;
+    font-size: 27px;
     text-decoration: underline;
     color: #d75151;
 }
@@ -49,8 +49,8 @@ body{
 
 #home h1{
     text-align: center;
-    color: white;
-    font-family: cursive;
+    color: rgb(255, 251, 254);
+    font-family: 'Times New Roman', Times, serif;
     font-size: 100px;
     text-shadow: 5px 5px 4px rgb(0, 0, 0);
 }
@@ -58,14 +58,14 @@ body{
 #home h2{
     text-align: center;
     color: white;
-    font-family: sans-serif;
+    font-family: 'Times New Roman', Times, serif;
     font-size: 50px;
     text-shadow: 5px 5px 4px rgb(0, 0, 0);
 }
 
 
 #about{
-    background-image: url(Interior.png);
+    background-image: url(Bar.png);
     background-size: cover;
     background-position: center;
     height: 800px;
