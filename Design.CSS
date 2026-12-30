@@ -172,6 +172,7 @@ body{
 }
 
 #about #sushiR{
+    transform: translateX(300px);
     position: absolute;
     display: block;
     margin: 0px;
@@ -179,6 +180,7 @@ body{
     width: 200px;
     right: 50px;
     top: 400px;
+    transition: transform 2s ease;
 }
 #about #sushiL{
     position: absolute;
@@ -186,7 +188,7 @@ body{
     margin: 0px;
     height: 200px;
     width: 200px;
-    left: -950px;
+    left: -1200px;
     top: 400px;
 }
 
