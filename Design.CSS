@@ -1,4 +1,7 @@
-
+@font-face {
+    font-family: kan;
+    src: url('Kanit-ExtraBoldItalic.ttf');
+}
 header{
     padding:20px;
     background-color: transparent;
@@ -15,7 +18,7 @@ header{
 }
 
 nav{
-    font-family: times;
+    font-family: kan, sans-serif;
     display: flex;
     gap: 60px;
     font-size: 20px;
@@ -50,7 +53,7 @@ body{
     z-index: 1;
     text-align: center;
     color: rgb(255, 251, 254);
-    font-family: 'Times New Roman', Times, serif;
+    font-family: kan, Times, serif;
     font-size: 100px;
     text-shadow: 5px 5px 4px rgb(0, 0, 0);
 }
