@@ -97,7 +97,7 @@ body{
     font-size: 25px;
     padding-right: 500px;
     padding-left: 200px;
-    padding-top: 100px;
+    padding-top: 0px;
     text-shadow: 2px 2px 2px rgb(0, 0, 0);
 }
 #about img{
