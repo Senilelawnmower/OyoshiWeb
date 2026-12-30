@@ -41,7 +41,7 @@ else{
 }
 }
 
-const observer = new IntersectionObserver((scroll) => {
+const obs = new IntersectionObserver((scroll) => {
     if(scroll[0].isIntersecting){
         sushiR.style.transform = 'translateX(0)';
         sushiL.style.transform = 'translateX(0)';
@@ -51,4 +51,4 @@ const observer = new IntersectionObserver((scroll) => {
         sushiL.style.transform = 'translateX(-300px)';
     }
 });
-observer.observe(about);
+obs.observe(about);
