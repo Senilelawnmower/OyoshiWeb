@@ -4,6 +4,9 @@ const about = document.querySelector('#about');
 const sushiR = document.querySelector('#sushiR');
 const sushiL = document.querySelector('#sushiL');
 const contactUs = document.getElementById('contactHeading');
+const address = document.getElementById('address');
+const phone = document.getElementById('phone');
+const email = document.getElementById('email');
 const n = document.querySelector('header');
 
 
@@ -54,6 +57,19 @@ const obs = new IntersectionObserver((scroll) => {
 obs.observe(about);
 
 const obs2 = new IntersectionObserver((scroll) => {
+    if(scroll[0].isIntersecting){
+        contactUs.style.transform = 'translateX(0)';
+        address.style.transform = 'translateX(0)';
+        phone.style.transform = 'translateX(0)';
+        email.style.transform = 'translateX(0)';
+
+    }
+    else{
+        contactUs.style.transform = 'translateX(500px)';
+        address.style.transform = 'translateX(500px)';
+        phone.style.transform = 'translateX(500px)';
+        email.style.transform = 'translateX(500px)';
+    }
 
 
 });

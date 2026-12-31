@@ -87,7 +87,7 @@ body{
     background-image: url(barthingy.png);
     background-size: cover;
     background-position: center;
-    height: 750px;
+    height: 850px;
     margin-top: 0px;
     margin-bottom: 0px;
 }
@@ -206,25 +206,56 @@ body{
     background-size: cover;
 }
 #contact h4{
+    transform: translateX(500px);
     position: absolute;
     margin: 0;
-    left: -500px;
+    right: 500px;
     text-shadow: 3px 3px 3px rgb(0, 0, 0);
     padding-top: 200px;
     text-align:center;
     color: #C8AA78;
     font-family: rat, Times, serif;
     font-size: 70px;
+    transition: transform 2s ease;
 }
-#contact p{
+#contact #address{
+    transform: translateX(500px);
     position: absolute;
-    left: -500px;
+    right: 500px;
+    bottom: 560px;
     color: #ffffff;
     font-family: rat;
     font-size: 25px;
     text-align: center;
     text-shadow: 3px 3px 3px rgb(0, 0, 0);
     margin: 10px 0;
+    transition: transform 2s ease;
+}
+#contact #phone{
+    transform: translateX(500px);
+    position: absolute;
+    right: 550px;
+    bottom: 500px;
+    color: #ffffff;
+    font-family: rat;
+    font-size: 25px;
+    text-align: center;
+    text-shadow: 3px 3px 3px rgb(0, 0, 0);
+    margin: 10px 0;
+    transition: transform 2s ease;
+}
+#contact #email{
+    transform: translateX(500px);
+    position: absolute;
+    right: 600px;
+    bottom: 440px;
+    color: #ffffff;
+    font-family: rat;
+    font-size: 25px;
+    text-align: center;
+    text-shadow: 3px 3px 3px rgb(0, 0, 0);
+    margin: 10px 0;
+    transition: transform 2s ease;
 }
 
 
