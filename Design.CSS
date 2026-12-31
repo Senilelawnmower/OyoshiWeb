@@ -209,27 +209,27 @@ body{
     transform: translateX(500px);
     position: absolute;
     margin: 0;
-    right: 460px;
+    right: 470px;
     text-shadow: 3px 3px 3px rgb(0, 0, 0);
-    padding-top: 200px;
+    padding-top: 25px;
     text-align:center;
     color: #C8AA78;
     font-family: rat, Times, serif;
     font-size: 70px;
-    transition: transform 2s ease;
+    transition: transform 0.5s ease;
 }
 #contact #address{
     transform: translateX(500px);
     position: absolute;
-    right: 470px;
-    bottom: 560px;
+    right: 480px;
+    top: 100px;
     color: #ffffff;
     font-family: Coromont, Times, serif;
     font-size: 25px;
     text-align: center;
     text-shadow: 3px 3px 3px rgb(0, 0, 0);
     margin: 10px 0;
-    transition: transform 2s ease;
+    transition: transform 0.7s ease;
 }
 
 
