@@ -3,11 +3,11 @@ const imtwo = document.querySelector('#imtwo');
 const about = document.querySelector('#about');
 const sushiR = document.querySelector('#sushiR');
 const sushiL = document.querySelector('#sushiL');
-
-
-
-
+const contactUs = document.getElementById('contactHeading');
 const n = document.querySelector('header');
+
+
+
 window.addEventListener('scroll', () => {
     if (window.scrollY > 50) {
         n.style.backgroundColor = '#917d63';
@@ -52,3 +52,9 @@ const obs = new IntersectionObserver((scroll) => {
     }
 });
 obs.observe(about);
+
+const obs2 = new IntersectionObserver((scroll) => {
+
+
+});
+obs2.observe(contactUs);
