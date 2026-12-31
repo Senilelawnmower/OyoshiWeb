@@ -221,7 +221,7 @@ body{
 #contact #address{
     transform: translateX(500px);
     position: absolute;
-    right: 500px;
+    right: 510px;
     bottom: 560px;
     color: #ffffff;
     font-family: rat;
