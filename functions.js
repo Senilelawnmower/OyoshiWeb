@@ -8,6 +8,7 @@ const address = document.getElementById('address');
 const phone = document.getElementById('phone');
 const email = document.getElementById('email');
 const hours = document.getElementById('hours');
+const bowl = document.getElementById('bowl');
 const n = document.querySelector('header');
 
 
@@ -64,6 +65,8 @@ const obs2 = new IntersectionObserver((scroll) => {
         phone.style.transform = 'translateX(0)';
         email.style.transform = 'translateX(0)';
         hours.style.transform = 'translateX(0)';
+        bowl.style.opacity = 1;
+
 
     }
     else{
@@ -72,6 +75,8 @@ const obs2 = new IntersectionObserver((scroll) => {
         phone.style.transform = 'translateX(500px)';
         email.style.transform = 'translateX(500px)';
         hours.style.transform = 'translateX(500px)';
+        bowl.style.opacity = 0;
+    
     }
 
 

@@ -107,7 +107,8 @@ body{
     font-weight: bold;
     font-size: 60px;
     padding-top: 25px;
-    text-shadow: 2px 2px 2px rgb(0, 0, 0)
+    text-shadow: 2px 2px 2px rgb(0, 0, 0);
+    padding-left: 40px;
 }
 #about hr{
     margin-top: -50px;
@@ -121,14 +122,14 @@ body{
 /* Holy crap my organization sucks */
 #about p{
     margin: 0px;
-    text-indent: 40px;
+    text-indent: 50px;
     font-weight: bold;
     text-align: left;
     color: #C8AA78;
     font-family: Times, serif;
     font-size: 25px;
-    padding-right: 400px;
-    padding-left: 440px;
+    padding-right: 380px;
+    padding-left: 420px;
     padding-top: -25px;
     text-shadow: 3px 3px 3px rgb(0, 0, 0);
 }
@@ -190,7 +191,7 @@ body{
     width: 300px;
     right: 50px;
     top: 250px;
-    transition: transform 2.2s ease;
+    transition: transform 1.8s ease;
 }
 #about #sushiL{
     transform: translateX(-300px);
@@ -201,7 +202,7 @@ body{
     width: 300px;
     left: -950px;
     top: 250px;
-    transition: transform 2.2s ease;
+    transition: transform 1.8s ease;
 
 }
 
@@ -217,7 +218,7 @@ body{
     transform: translateX(500px);
     position: absolute;
     margin: 0;
-    right: 480px;
+    right: 490px;
     text-shadow: 3px 3px 3px rgb(0, 0, 0);
     padding-top: 100px;
     text-align:center;
@@ -230,7 +231,7 @@ body{
     font-weight: bold;
     transform: translateX(500px);
     position: absolute;
-    right: 490px;
+    right: 500px;
     top: 170px;
     color: #ffffff;
     font-family: Cormorant, Times, serif;
@@ -244,7 +245,7 @@ body{
     font-weight: bold;
     transform: translateX(500px);
     position: absolute;
-    right: 540px;
+    right: 550px;
     top: 220px;
     color: #ffffff;
     font-family: Cormorant, Times, serif;
@@ -259,7 +260,7 @@ body{
     font-weight: bold;
     transform: translateX(500px);
     position: absolute;
-    right: 580px;
+    right: 600px;
     top: 270px;
     color: #ffffff;
     font-family: Cormorant, Times, serif;
@@ -273,7 +274,7 @@ body{
     font-weight: bold;
     transform: translateX(500px);
     position: absolute;
-    right: 580px;
+    right: 595px;
     top: 320px;
     color: #ffffff;
     font-family: Cormorant, Times, serif;
@@ -282,6 +283,14 @@ body{
     text-shadow: 3px 3px 3px rgb(0, 0, 0);
     margin: 10px 0;
     transition: transform 1.8s ease;
+}
+#contact #bowl{
+    width: 300px;
+    height: 300px;
+    padding-top: 200px;
+    padding-left: 200px;
+    opacity: 1;
+    transition: opacity 4s ease-in-out;
 }
 
 
