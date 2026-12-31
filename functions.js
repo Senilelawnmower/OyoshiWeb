@@ -65,7 +65,7 @@ const obs2 = new IntersectionObserver((scroll) => {
         phone.style.transform = 'translateX(0)';
         email.style.transform = 'translateX(0)';
         hours.style.transform = 'translateX(0)';
-        bowl.style.opacity = 1;
+        bowl.style.transform = 'translateY(0)';
 
 
     }
@@ -75,7 +75,7 @@ const obs2 = new IntersectionObserver((scroll) => {
         phone.style.transform = 'translateX(500px)';
         email.style.transform = 'translateX(500px)';
         hours.style.transform = 'translateX(500px)';
-        bowl.style.opacity = 0;
+        bowl.style.transform = 'translateY(500px)';
     
     }
 
