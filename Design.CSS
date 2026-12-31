@@ -34,7 +34,7 @@ nav{
     font-family: cormorant, sans-serif;
     display: flex;
     gap: 60px;
-    font-size: 20px;
+    font-size: 25px;
     padding-right: 40px;
 }
 nav a{
@@ -112,7 +112,7 @@ body{
 
 /* Holy crap my organization sucks */
 #about p{
-    text-indent: 30px;
+    text-indent: 40px;
     font-weight: bold;
     text-align: left;
     color: #C8AA78;
@@ -192,6 +192,11 @@ body{
     left: -950px;
     top: 250px;
     transition: transform 2s ease;
+}
+
+#gallery{
+    background-image: ;
+
 }
 
 
