@@ -209,7 +209,7 @@ body{
     transform: translateX(500px);
     position: absolute;
     margin: 0;
-    right: 500px;
+    right: 460px;
     text-shadow: 3px 3px 3px rgb(0, 0, 0);
     padding-top: 200px;
     text-align:center;
@@ -221,42 +221,17 @@ body{
 #contact #address{
     transform: translateX(500px);
     position: absolute;
-    right: 510px;
+    right: 470px;
     bottom: 560px;
     color: #ffffff;
-    font-family: rat;
+    font-family: Coromont, Times, serif;
     font-size: 25px;
     text-align: center;
     text-shadow: 3px 3px 3px rgb(0, 0, 0);
     margin: 10px 0;
     transition: transform 2s ease;
 }
-#contact #phone{
-    transform: translateX(500px);
-    position: absolute;
-    right: 550px;
-    bottom: 500px;
-    color: #ffffff;
-    font-family: rat;
-    font-size: 25px;
-    text-align: center;
-    text-shadow: 3px 3px 3px rgb(0, 0, 0);
-    margin: 10px 0;
-    transition: transform 2s ease;
-}
-#contact #email{
-    transform: translateX(500px);
-    position: absolute;
-    right: 600px;
-    bottom: 440px;
-    color: #ffffff;
-    font-family: rat;
-    font-size: 25px;
-    text-align: center;
-    text-shadow: 3px 3px 3px rgb(0, 0, 0);
-    margin: 10px 0;
-    transition: transform 2s ease;
-}
+
 
 
 
