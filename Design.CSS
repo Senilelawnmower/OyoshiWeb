@@ -312,11 +312,33 @@ body{
 }
 #end #tictac{
  position: absolute;
-    left: 50%;
-    transform: translateX(-50%);
+    left: 550px;
     top: 200px;
+    transform: translateY(500px);
+    transition: transform 1.5s ease;
     height: 150px;
     width: 150px;
+    margin:0;
+}
+#end #facebook{
+    position: absolute;
+    left: 650px;
+    top: 200px;
+    transform: translateY(500px);
+    transition: transform 1.5s ease;
+    height: 150px;
+    width: 150px;
+    margin:0;
+}
+#end #instagram{
+    position: absolute;
+    left: 750px;
+    top: 200px;
+    transform: translateY(500px);
+    transition: transform 1.5s ease;
+    height: 150px;
+    width: 150px;
+    margin:0;
 }
 #contact #carlee{
     position: absolute;
@@ -331,7 +353,8 @@ body{
     position: relative;
     background-color: #C8AA78;
     width: 100%;
-    height: 525px
+    height: 525px;
+    margin: 0;
  
 }
 #end #endHeading{

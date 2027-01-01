@@ -12,6 +12,10 @@ const bowl = document.getElementById('bowl');
 const iceCream = document.getElementById('IceCream');
 const sashimi = document.getElementById('sashimi');
 const carlee = document.getElementById('carlee');
+const tictac = document.getElementById('tictac');
+const facebook = document.getElementById('facebook');
+const instagram = document.getElementById('instagram');
+const end = document.querySelector('#end');
 const n = document.querySelector('header');
 
 
@@ -91,3 +95,17 @@ const obs2 = new IntersectionObserver((scroll) => {
 
 });
 obs2.observe(contactUs);
+
+obs3 = new IntersectionObserver((scroll) => {
+    if(scroll[0].isIntersecting){
+        tictac.style.transform = 'translateY(0)';
+        facebook.style.transform = 'translateY(0)';
+        instagram.style.transform = 'translateY(0)';
+    }
+    else{
+        tictac.style.transform = 'translateY(500px)';
+        facebook.style.transform = 'translateY(500px)';
+        instagram.style.transform = 'translateY(500px)';
+    }
+});
+obs3.observe(end);
