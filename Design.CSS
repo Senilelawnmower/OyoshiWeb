@@ -314,8 +314,8 @@ body{
  position: absolute;
     left: 550px;
     top: 200px;
-    transform: translateY(500px);
-    transition: transform 1s ease;
+    transform: translateY(200px);
+    transition: transform 1.2s ease;
     height: 150px;
     width: 150px;
     margin:0;
@@ -324,8 +324,8 @@ body{
     position: absolute;
     left: 650px;
     top: 200px;
-    transform: translateY(500px);
-    transition: transform 1s ease;
+    transform: translateY(200px);
+    transition: transform 1.4s ease;
     height: 150px;
     width: 150px;
     margin:0;
@@ -334,8 +334,8 @@ body{
     position: absolute;
     left: 750px;
     top: 200px;
-    transform: translateY(500px);
-    transition: transform 1s ease;
+    transform: translateY(200px);
+    transition: transform 1.6s ease;
     height: 150px;
     width: 150px;
     margin:0;
