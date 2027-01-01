@@ -71,7 +71,7 @@ const obs2 = new IntersectionObserver((scroll) => {
         bowl.style.transform = 'translateY(0) rotate(0deg)';
         iceCream.style.transform = 'translateX(0) rotate(0deg)';
         sashimi.style.transform = 'translateY(0)';
-        carlee.style.transform = 'translateX(0)';
+        carlee.style.transform = 'translateX(0) rotate(0deg)';
 
 
     }
@@ -83,8 +83,8 @@ const obs2 = new IntersectionObserver((scroll) => {
         hours.style.transform = 'translateX(500px)';
         bowl.style.transform = 'translateY(500px) rotate(180deg)';
         iceCream.style.transform = 'translateX(500px) rotate(360deg)';
-        sashimi.style.transform = 'translateY(550px)';
-        carlee.style.transform = 'translateX(500px)';
+        sashimi.style.transform = 'translateY(525px)';
+        carlee.style.transform = 'translateX(500px) rotate(360deg)';
     
     }
 
