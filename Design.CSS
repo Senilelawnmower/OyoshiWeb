@@ -315,7 +315,7 @@ body{
     left: 550px;
     top: 200px;
     transform: translateY(500px);
-    transition: transform 1.5s ease;
+    transition: transform 1s ease;
     height: 150px;
     width: 150px;
     margin:0;
@@ -325,7 +325,7 @@ body{
     left: 650px;
     top: 200px;
     transform: translateY(500px);
-    transition: transform 1.5s ease;
+    transition: transform 1s ease;
     height: 150px;
     width: 150px;
     margin:0;
@@ -335,7 +335,7 @@ body{
     left: 750px;
     top: 200px;
     transform: translateY(500px);
-    transition: transform 1.5s ease;
+    transition: transform 1s ease;
     height: 150px;
     width: 150px;
     margin:0;
