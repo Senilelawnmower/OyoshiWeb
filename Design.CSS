@@ -289,8 +289,19 @@ body{
     height: 300px;
     padding-top: 150px;
     padding-left: 150px;
-    transform: translateY (500px);
+    transform: translateY (500px) rotate(180deg);
     transition: transform 1.5s ease;
+}
+#contact #IceCream{
+    position: absolute;
+    width: 370px;
+    height: 300px;
+    top: 300px;
+    right: 90px;
+    transform: translateX (500px) rotate(360deg);
+    transition: transform 2s ease;
+   
+
 }
 
 

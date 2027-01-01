@@ -9,6 +9,7 @@ const phone = document.getElementById('phone');
 const email = document.getElementById('email');
 const hours = document.getElementById('hours');
 const bowl = document.getElementById('bowl');
+const iceCream = document.getElementById('IceCream');
 const n = document.querySelector('header');
 
 
@@ -65,7 +66,8 @@ const obs2 = new IntersectionObserver((scroll) => {
         phone.style.transform = 'translateX(0)';
         email.style.transform = 'translateX(0)';
         hours.style.transform = 'translateX(0)';
-        bowl.style.transform = 'translateY(0)';
+        bowl.style.transform = 'translateY(0) rotate(0deg)';
+        iceCream.style.transform = 'translateX(0) rotate(0deg)';
 
 
     }
@@ -75,7 +77,8 @@ const obs2 = new IntersectionObserver((scroll) => {
         phone.style.transform = 'translateX(500px)';
         email.style.transform = 'translateX(500px)';
         hours.style.transform = 'translateX(500px)';
-        bowl.style.transform = 'translateY(500px)';
+        bowl.style.transform = 'translateY(500px) rotate(180deg)';
+        iceCream.style.transform = 'translateX(500px) rotate(360deg)';
     
     }
 
