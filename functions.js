@@ -11,13 +11,14 @@ const hours = document.getElementById('hours');
 const bowl = document.getElementById('bowl');
 const iceCream = document.getElementById('IceCream');
 const sashimi = document.getElementById('sashimi');
+const carlee = document.getElementById('carlee');
 const n = document.querySelector('header');
 
 
 
 window.addEventListener('scroll', () => {
     if (window.scrollY > 50) {
-        n.style.backgroundColor = '#917d63';
+        n.style.backgroundColor = '#C8AA78';
     } else {
         n.style.backgroundColor = 'transparent';
     }
@@ -70,6 +71,7 @@ const obs2 = new IntersectionObserver((scroll) => {
         bowl.style.transform = 'translateY(0) rotate(0deg)';
         iceCream.style.transform = 'translateX(0) rotate(0deg)';
         sashimi.style.transform = 'translateY(0)';
+        carlee.style.transform = 'translateX(0)';
 
 
     }
@@ -81,7 +83,8 @@ const obs2 = new IntersectionObserver((scroll) => {
         hours.style.transform = 'translateX(500px)';
         bowl.style.transform = 'translateY(500px) rotate(180deg)';
         iceCream.style.transform = 'translateX(500px) rotate(360deg)';
-        sashimi.style.transform = 'translateY(600px)';
+        sashimi.style.transform = 'translateY(550px)';
+        carlee.style.transform = 'translateX(500px)';
     
     }
 
