@@ -10,8 +10,6 @@ const email = document.getElementById('email');
 const hours = document.getElementById('hours');
 const bowl = document.getElementById('bowl');
 const iceCream = document.getElementById('IceCream');
-const sashimi = document.getElementById('sashimi');
-const carlee = document.getElementById('carlee');
 const tictac = document.getElementById('tictac');
 const facebook = document.getElementById('facebook');
 const instagram = document.getElementById('instagram');
@@ -74,7 +72,6 @@ const obs2 = new IntersectionObserver((scroll) => {
         hours.style.transform = 'translateX(0)';
         bowl.style.transform = 'translateY(0) rotate(0deg)';
         iceCream.style.transform = 'translateX(0) rotate(0deg)';
-        carlee.style.transform = 'translateX(0) rotate(0deg)';
 
 
     }
@@ -86,7 +83,6 @@ const obs2 = new IntersectionObserver((scroll) => {
         hours.style.transform = 'translateX(500px)';
         bowl.style.transform = 'translateY(500px) rotate(180deg)';
         iceCream.style.transform = 'translateX(500px) rotate(360deg)';
-        carlee.style.transform = 'translateX(500px) rotate(360deg)';
     
     }
 
