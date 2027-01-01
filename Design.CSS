@@ -210,7 +210,7 @@ body{
     position: relative;
     margin-top: -100px;
     background-image: url(food.png);
-    height: 750px;
+    height: 850px;
     background-size: cover;
 }
 #contact h4{
@@ -300,8 +300,15 @@ body{
     right: 90px;
     transform: translateX (500px) rotate(360deg);
     transition: transform 2s ease;
-   
 
+}
+#contact #sashimi{
+    position: absolute;
+    width: 380px;
+    height: 300px;
+    bottom: 0px;
+    transform: translateY (600px);
+    transition: transform 2.2s ease;
 }
 
 
